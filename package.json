@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@fastify/static": "10.1.7",
-    "fastify": "5.12.7",
+    "fastify": "5.12.8",
     "multicast-dns": "7.2.5",
     "zod": "4.6.7"
   },
